@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Cyber Security Analyzer</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<h1>🔐 Intelligent Security Analyzer</h1>
+
+<div class="dashboard">
+
+    <div class="card">
+        <h2>Password Strength Analyzer</h2>
+        <input type="password" id="password" placeholder="Enter Password">
+        <div class="meter">
+            <div id="strengthBar"></div>
+        </div>
+        <p id="strengthText"></p>
+    </div>
+
+    <div class="card">
+        <h2>Phishing URL Detector</h2>
+        <input type="text" id="url" placeholder="Enter URL">
+        <div class="meter">
+            <div id="riskBar"></div>
+        </div>
+        <p id="urlResult"></p>
+    </div>
+
+</div>
+
+<script src="/script.js"></script>
+
+</body>
+</html>
